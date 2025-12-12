@@ -1,0 +1,30 @@
+<html>
+<head>
+<title>Course Feedback Form</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+<h2>Course Feedback</h2>
+
+<form id="feedbackForm">
+
+<label>Course Name</label>
+<input type="text" id="courseName" required>
+
+<label>Faculty</label>
+<input type="text" id="facultyName"  required>
+
+<label>Rating (1–5)</label>
+<input type="number" id="rating" min="1" max="5" required>
+
+<label>Comments</label>
+<textarea id="comments"  placeholder="Write your comments..."></textarea>
+
+<button type="submit">Submit Feedback</button>
+</form>
+</div>
+
+</body>
+</html>
